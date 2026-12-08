@@ -21,3 +21,8 @@ now 3<3 nope iner lopp out again  go to outer loop
 5<5 nope inner loop will not run now outer loop will run again and i=4
 j=0 j<5 hi then inerr lopp will run 5 times and print *>>>
 i did not underatdn now i shaould do using pen or copy 
+## This is my target for DSA beafore ending this year 2026 
+## Our DSA target
+## 120 problems
+## i will solve 10 problems in a week and 40 problems in a month and 120 problems in 3 months
+# so yeah i will keep in my mind everyday
