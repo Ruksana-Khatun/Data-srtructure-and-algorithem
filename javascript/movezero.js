@@ -74,4 +74,30 @@ let k = 2;
 
 console.log(rotateArray(arr, k));
 
+let maxsum = -2;
+function maxsubarrysum(arr){
+    
+    let curretsum=arr[0];
+    let maxsum=arr[0];
+    for(let i=0;i<arr.length;i++){
+        curretsum=Math.max(arr[i],curretsum + arr[i]);
+        maxsum=Math.max(maxsum,curretsum)
+    }
+    return maxsum
+}
+console.log(maxsubarrysum(arr))
 
+// find out massubaaray sum
+function maxsubarray(){
+    for(let i=0;i<arr.length;i++){
+        for(j=i;j<arr.length;j++){
+            let subarray=arr.slice(i,j+1)
+            console.log(subarray)
+        }
+    }
+}
+maxsubarray(arr)
+function findmaxsubaary(arr){
+    
+
+}
